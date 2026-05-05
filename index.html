@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Missioni Segrete: Detective Scolastici Europei</title>
+    <style>
+        :root {
+            --primary: #1e40af;
+            --accent: #f59e0b;
+            --bg: #f1f5f9;
+            --card-bg: #ffffff;
+            --text: #0f172a;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.5;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            padding: 30px 20px;
+            background: var(--primary);
+            color: white;
+            border-radius: 12px;
+            margin-bottom: 30px;
+        }
+        h1 { margin: 0; font-size: 2rem; }
+        .intro { font-size: 1rem; opacity: 0.9; margin-top: 10px; }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .mission-card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 10px;
+            border-top: 5px solid var(--accent);
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+        }
+        .mission-card h2 {
+            margin-top: 0;
+            color: var(--primary);
+            font-size: 1.25rem;
+        }
+        .label {
+            font-weight: bold;
+            color: #475569;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            margin-top: 10px;
+            display: block;
+        }
+        .instruction {
+            background: #fefce8;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            margin-top: auto;
+            border: 1px dashed #f59e0b;
+        }
+        .rule-box {
+            background: #ffffff;
+            border: 2px solid var(--primary);
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 30px;
+        }
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>🕵️ Missioni Detective: Scuole d'Europa</h1>
+        <p class="intro">Scegli una missione, indaga sul web e crea il tuo contenuto per il sito della classe!</p>
+    </header>
+
+    <div class="grid">
+        <!-- 1. Germania -->
+        <div class="mission-card" style="border-top-color: #000;">
+            <h2>🇩🇪 Il Cono Gigante</h2>
+            <span class="label">Indizio</span>
+            <p>Cerca il termine tedesco <strong>"Schultüte"</strong>.</p>
+            <span class="label">Cosa scoprire</span>
+            <p>Chi la regala? Cosa c'è dentro? In che giorno si riceve?</p>
+            <div class="instruction">
+                <strong>Task Canva:</strong> Crea un "post-it" con la foto di un cono e spiegane il significato.
+            </div>
+        </div>
+
+        <!-- 2. Finlandia -->
+        <div class="mission-card" style="border-top-color: #003580;">
+            <h2>🇫🇮 In calzini o a piedi nudi?</h2>
+            <span class="label">Indizio</span>
+            <p>Cerca l'abitudine finlandese di <strong>togliersi le scarpe</strong> a scuola.</p>
+            <span class="label">Cosa scoprire</span>
+            <p>Perché lo fanno? Come aiuta la concentrazione e il rumore?</p>
+            <div class="instruction">
+                <strong>Task Canva:</strong> Usa l'icona di un calzino e scrivi perché le scuole del nord sono così silenziose.
+            </div>
+        </div>
+
+        <!-- 3. Estonia -->
+        <div class="mission-card" style="border-top-color: #0072ce;">
+            <h2>🇪🇪 Piccoli Programmatori</h2>
+            <span class="label">Indizio</span>
+            <p>Cerca il progetto <strong>"ProgeTiiger"</strong>.</p>
+            <span class="label">Cosa scoprire</span>
+            <p>È vero che imparano il coding già all'asilo? Quali robot usano in classe?</p>
+            <div class="instruction">
+                <strong>Task Canva:</strong> Crea un box tecnologico che spieghi perché l'Estonia è la scuola più digitale d'Europa.
+            </div>
+        </div>
+
+        <!-- 4. Danimarca -->
+        <div class="mission-card" style="border-top-color: #c8102e;">
+            <h2>🇩🇰 Lezioni nel Bosco</h2>
+            <span class="label">Indizio</span>
+            <p>Cerca il concetto di <strong>"Udeskole"</strong>.</p>
+            <span class="label">Cosa scoprire</span>
+            <p>Dove fanno lezione almeno una volta a settimana? Anche se nevica?</p>
+            <div class="instruction">
+                <strong>Task Canva:</strong> Usa un'icona di un albero per spiegare che la natura è la loro vera aula.
+            </div>
+        </div>
+
+        <!-- 5. Paesi Bassi -->
+        <div class="mission-card" style="border-top-color: #ff4f00;">
+            <h2>🇳🇱 Il Test del Destino</h2>
+            <span class="label">Indizio</span>
+            <p>Cerca il test <strong>"Cito"</strong> o la scelta della scuola a 12 anni.</p>
+            <span class="label">Cosa scoprire</span>
+            <p>Come scelgono la scuola superiore così giovani? Quali sono i 3 percorsi?</p>
+            <div class="instruction">
+                <strong>Task Canva:</strong> Disegna un bivio grafico per mostrare le strade che uno studente olandese può prendere.
+            </div>
+        </div>
+
+        <!-- 6. Svizzera -->
+        <div class="mission-card" style="border-top-color: #da291c;">
+            <h2>🇨🇭 Studiare e Guadagnare</h2>
+            <span class="label">Indizio</span>
+            <p>Cerca il <strong>sistema duale</strong> svizzero.</p>
+            <span class="label">Cosa scoprire</span>
+            <p>Quanti giorni passano al lavoro? È vero che ricevono uno stipendio a 15 anni?</p>
+            <div class="instruction">
+                <strong>Task Canva:</strong> Crea un box "Studente o Lavoratore?" con un'icona di un salvadanaio.
+            </div>
+        </div>
+
+        <!-- 7. Portogallo -->
+        <div class="mission-card" style="border-top-color: #046a38;">
+            <h2>🇵🇹 Scuola a Turni</h2>
+            <span class="label">Indizio</span>
+            <p>Cerca gli <strong>orari delle scuole pubbliche</strong> portoghesi.</p>
+            <span class="label">Cosa scoprire</span>
+            <p>Perché alcuni vanno solo la mattina e altri solo il pomeriggio?</p>
+            <div class="instruction">
+                <strong>Task Canva:</strong> Disegna un orologio diviso a metà per spiegare il sistema dei turni.
+            </div>
+        </div>
+
+        <!-- 8. Norvegia -->
+        <div class="mission-card" style="border-top-color: #ba0c2f;">
+            <h2>🇳🇴 Niente Voti?</h2>
+            <span class="label">Indizio</span>
+            <p>Voti e bocciature nelle <strong>scuole dell'obbligo norvegesi</strong>.</p>
+            <span class="label">Cosa scoprire</span>
+            <p>Fino a che età non ci sono voti sulla pagella? Si può essere bocciati?</p>
+            <div class="instruction">
+                <strong>Task Canva:</strong> Crea un box "Curiosità: Una scuola senza stress" con un grande punto interrogativo.
+            </div>
+        </div>
+
+        <!-- 9. Francia -->
+        <div class="mission-card" style="border-top-color: #002395;">
+            <h2>🇫🇷 Mensa da Ristorante</h2>
+            <span class="label">Indizio</span>
+            <p>La <strong>pausa pranzo</strong> nelle scuole francesi.</p>
+            <span class="label">Cosa scoprire</span>
+            <p>Quante portate mangiano a mezzogiorno? Esistono i distributori di merendine?</p>
+            <div class="instruction">
+                <strong>Task Canva:</strong> Disegna un mini-menù del giorno "tipo" di una scuola francese.
+            </div>
+        </div>
+
+        <!-- 10. Regno Unito -->
+        <div class="mission-card" style="border-top-color: #cf142b;">
+            <h2>🇬🇧 Divieti Assurdi</h2>
+            <span class="label">Indizio</span>
+            <p>Regole delle <strong>divise scolastiche</strong> inglesi.</p>
+            <span class="label">Cosa scoprire</span>
+            <p>Cerca regole su capelli tinti, trucco o calzini. Cosa succede se sbagli?</p>
+            <div class="instruction">
+                <strong>Task Canva:</strong> Crea una grafica "Identikit" con le frecce che indicano i divieti di abbigliamento.
+            </div>
+        </div>
+    </div>
+
+    <div class="rule-box">
+        <h3>⚠️ Regole del Buon Detective:</h3>
+        <ul>
+            <li><strong>Verifica:</strong> Non fidarti del primo sito, controlla almeno due fonti.</li>
+            <li><strong>Sintesi:</strong> Scrivi testi brevi (max 3 righe). Nessuno legge i muri di testo!</li>
+            <li><strong>Stile:</strong> Usa colori vivaci e icone che attirino l'attenzione sul sito.</li>
+        </ul>
+    </div>
+
+    <footer>
+        Progetto Confronto Sistemi Scolastici • Attività per Aula Computer
+    </footer>
+</div>
+
+</body>
+</html>
